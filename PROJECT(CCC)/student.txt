@@ -1,0 +1,6 @@
+1 joe 100.00
+2 ross 98.00
+3 MR.Bing 99.00
+4 monica 100.00
+5 phoebe 96.00
+6 rachel 90.00
